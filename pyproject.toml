@@ -1,0 +1,16 @@
+[project]
+name = "audio-analyzer-v2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "librosa>=0.10.0",
+    "matplotlib>=3.7.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "plotly>=5.18.0",
+    "scipy>=1.10.0",
+    "soundfile>=0.12.0",
+    "streamlit>=1.32.0",
+]
